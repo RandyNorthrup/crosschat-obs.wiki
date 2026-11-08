@@ -2,7 +2,7 @@
 
 CrossChat needs to know one thing from your streaming app: when you are live.
 
-> **Next release.** Streamlabs Desktop and the Start stream button arrive with the first release after 1.8.0. CrossChat 1.8.0 follows OBS only, though its widgets already work in any app that can show a web page.
+> **Next release.** Streamlabs Desktop and the Start stream button arrive with the first release after 1.8.0. CrossChat 1.8.0 follows OBS only, though its widgets are ordinary web pages.
 
 | Streaming app | What to do |
 |---|---|
@@ -71,7 +71,7 @@ A Stream Deck or hotkey tool can press these for you. With the setup program, th
 "%LOCALAPPDATA%\CrossChat\python\pythonw.exe" "%LOCALAPPDATA%\CrossChat\hub\control.py" stream-end
 ```
 
-With **Another app**, X can only go live on your word: CrossChat can't see whether your video is really going out.
+With **Another app**, X can only go live on your word: CrossChat can't see whether your video is really going out. This mode hasn't been tested inside any specific app yet. See [Known Limits](Known-Limits#streaming-apps).
 
 ## Closing CrossChat
 

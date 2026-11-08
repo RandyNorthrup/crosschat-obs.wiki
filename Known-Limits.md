@@ -14,9 +14,9 @@ CrossChat reads **X Live Studio, TikTok LIVE, Facebook Live Producer and Instagr
 
 ## Streaming apps
 
-**Next release:** Streamlabs Desktop was tested on Windows with version 1.21.9, signed out, streaming to a private receiver on the same PC. CrossChat found it, followed a real stream from start to stop, the widgets showed in its Browser Source and in the video it sent, and CrossChat closed when it closed. Its Mac version, and going live to a real platform through it, aren't tested yet.
+**Next release:** Streamlabs Desktop was tested on Windows with version 1.21.9, signed out, streaming to a private receiver on the same PC. CrossChat found it, followed a real stream from start to stop, the chat feed showed in its Browser Source and in the video it sent, and CrossChat closed when it closed. The other three widgets in its Browser Source, its Mac version, and going live to a real platform through it, aren't tested yet.
 
-Other apps use the **Start stream** button, so CrossChat only knows what you tell it.
+**Other apps** (XSplit, vMix, Meld Studio and the rest) haven't been tested. They use the **Start stream** button, so CrossChat only knows what you tell it. The widgets are ordinary web pages, so an app that can show one should work.
 
 ## Platforms
 

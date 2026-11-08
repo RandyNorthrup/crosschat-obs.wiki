@@ -14,7 +14,7 @@ No. Your streaming app does that. To reach several platforms at once, use what y
 
 ## Does it work with Streamlabs, XSplit or vMix?
 
-The on-stream widgets work in any app that can show a web page. Following Streamlabs Desktop, and a Start stream button for other apps, arrive with the first release after 1.8.0. See [Streaming Apps](Streaming-Apps).
+The on-stream widgets are ordinary web pages, so an app that can show one should work. OBS and Streamlabs Desktop are the ones tested. Following Streamlabs Desktop, and a Start stream button for other apps, arrive with the first release after 1.8.0. See [Streaming Apps](Streaming-Apps) and [Known Limits](Known-Limits#streaming-apps).
 
 ## Do I need the browser extension?
 
