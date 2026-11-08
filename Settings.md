@@ -14,6 +14,8 @@ Most settings are in the chat window: the gear (**Settings**), on the streaming 
 | **Check the stream** | Test chat, alert, featured message or viewer count on the widgets |
 | **About** | The version, the address other devices use, and the update notice switch |
 
+![Settings → Channels & options, with the Streaming app choice](https://raw.githubusercontent.com/RandyNorthrup/crosschat-obs/main/assets/screenshots/settings-channels.png)
+
 ## config.json
 
 Everything Settings doesn't show is in `config.json`. Restart OBS after changing it.

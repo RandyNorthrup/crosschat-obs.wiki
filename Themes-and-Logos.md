@@ -36,6 +36,8 @@ http://127.0.0.1:4466/overlay/chat?theme=bubbles          just-chatting scene
 
 Open **Platform logos and names** in the Studio, to brand the widgets your way or to hide which platform a message came from.
 
+![The Platform logos and names section, with custom logos on all four widgets in the preview](https://raw.githubusercontent.com/RandyNorthrup/crosschat-obs/main/assets/screenshots/studio-logos.png)
+
 - **Every platform** sets one logo or name for all of them.
 - A row for **one platform** beats it. With neither set, you get the built-in one.
 - **Choose…** takes a PNG, JPEG, WebP or SVG of up to 8 MB. The Studio redraws it as a small picture inside the theme, so exporting a theme takes its logos along.

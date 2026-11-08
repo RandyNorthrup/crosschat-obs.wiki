@@ -46,7 +46,9 @@ If the dock says "Couldn't load that page!", OBS opened it before CrossChat was 
 3. In Settings → Channels & options, set **Streaming app** to **Streamlabs Desktop**.
 4. Add the [widgets](On-Stream-Widgets): *Sources → + → Browser Source*.
 
-CrossChat then follows your stream by itself and closes when Streamlabs closes.
+CrossChat then follows your stream by itself and closes when Streamlabs closes. This is the video a real Streamlabs Desktop sent, with the chat feed in its Browser Source:
+
+![The video from Streamlabs Desktop, showing the CrossChat chat feed](https://raw.githubusercontent.com/RandyNorthrup/crosschat-obs/main/assets/screenshots/streamlabs-output.png)
 
 On **Find it by itself**, the default, CrossChat follows a Streamlabs Desktop that is already running when it starts. If you open CrossChat before Streamlabs, choose **Streamlabs Desktop**, and it waits as long as it takes.
 
@@ -59,6 +61,8 @@ On **Find it by itself**, the default, CrossChat follows a Streamlabs Desktop th
 3. In Settings → Channels & options, set **Streaming app** to **Another app**.
 4. Add the [widgets](On-Stream-Widgets) the way your app adds a web page.
 5. Press **Start stream** at the top of the chat window when you go live, and **End stream** when you stop.
+
+![The top of the chat window: OFF AIR with a Start stream button, then LIVE with an End stream button](https://raw.githubusercontent.com/RandyNorthrup/crosschat-obs/main/assets/screenshots/start-stream.png)
 
 A Stream Deck or hotkey tool can press these for you. With the setup program, the commands are:
 
