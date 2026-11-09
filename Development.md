@@ -13,13 +13,13 @@ flowchart LR
     WID["Widgets<br/>chat · featured · viewers · alerts"]
     EXT["Browser extension"]
   end
-  CHAT["Twitch, YouTube, Kick chat"] --> HUB
+  CHAT["Twitch, YouTube, Kick,<br/>Rumble chat"] --> HUB
   PH["Phone or other PC<br/>(paired, port 4467)"] <--> HUB
   HUB -- live feed --> WIN
   HUB -- live feed --> WID
   WIN -- "replies, moderation" --> EXT
   EXT -- "posts as you" --> SITES["YouTube, X, TikTok,<br/>Facebook, Instagram, Rumble"]
-  SITES -- "chat they show" --> EXT --> HUB
+  PAGES["X, TikTok, Facebook,<br/>Instagram live pages"] -- "chat they show" --> EXT --> HUB
 ```
 
 | Part | Path | Does |

@@ -43,7 +43,7 @@ The companion talks to CrossChat on the streaming PC, so that PC must be on and 
 | Show on stream, Answer later, quick-reply editing, test events | CrossChat running |
 | Replies and moderation on Twitch | Twitch connected on the streaming PC |
 | Replies and moderation on Kick | Kick connected on the streaming PC |
-| Replies and moderation on YouTube, replies on X | The CrossChat window open on the streaming PC, in Chrome or Edge with the extension |
+| Replies on YouTube, X, TikTok, Facebook, Instagram and Rumble; moderation on YouTube, Facebook and Rumble | The CrossChat window open on the streaming PC, in Chrome or Edge with the extension |
 | Read aloud | The CrossChat window open on the streaming PC, in Chrome or Edge |
 | Text-to-speech settings, filters, chat history | Only on the streaming PC |
 

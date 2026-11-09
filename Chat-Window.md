@@ -14,7 +14,7 @@ Put it somewhere your streaming app doesn't capture. By default it docks at the 
 | Answer one platform | Press its button next to **only:**, then type |
 | Answer one person | Hover their message → **reply**. On Twitch that's a threaded reply |
 
-The counter warns when a message is too long for a platform: X takes 140 characters, TikTok 150, YouTube 200, Twitch and Kick 500.
+The counter warns when a message is too long for a platform: X takes 140 characters, TikTok 150, YouTube and Rumble 200, Twitch and Kick 500, Instagram 2200, Facebook 8000.
 
 ### Quick replies
 

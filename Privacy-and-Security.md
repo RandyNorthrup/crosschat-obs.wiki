@@ -31,7 +31,7 @@ CrossChat has no server, no account and no telemetry. Everything runs on your PC
 
 ## Protection from other websites
 
-- CrossChat listens on `127.0.0.1` and answers only under that address, so a website can't reach it under another name.
+- CrossChat listens on `127.0.0.1` and answers only under `127.0.0.1` or `localhost`, so a website can't reach it under another name.
 - Other websites get nothing from it, not even the chat, and can't put the CrossChat window in a frame.
 - Anything that does something, such as opening windows or going live, is refused when another website asks for it.
 - Your own overlay pages run at their own address and get only the public chat.

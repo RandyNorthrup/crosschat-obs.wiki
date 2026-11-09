@@ -35,13 +35,11 @@ Everything runs on your own PC and home network. There is no CrossChat server an
 
 - Windows 10 or 11, macOS 15 or newer, or 64-bit Linux.
 - OBS Studio 28 or newer. See [Streaming Apps](Streaming-Apps) for other apps.
-- Chrome or Edge, for replying and for X and TikTok. On a Mac also Chromium, and on Linux also Chromium and Brave.
+- Chrome or Edge, for replying (except on Twitch and Kick), and for X, TikTok, Facebook and Instagram chat. On a Mac also Chromium, and on Linux also Chromium and Brave.
 
 CrossChat doesn't send your video anywhere. Your streaming app does that. To reach several platforms at once, use what you already use for that, such as the [obs-multi-rtmp](https://github.com/sorayuki/obs-multi-rtmp) plugin or a restreaming service.
 
 ## About this wiki
-
-This wiki describes CrossChat **1.8.0**, the latest release. Anything marked **Next release** is finished and on the `main` branch, and arrives with the first release after 1.8.0.
 
 - **Download:** [latest release](https://github.com/RandyNorthrup/crosschat-obs/releases/latest)
 - **Report a problem:** [Issues](https://github.com/RandyNorthrup/crosschat-obs/issues)

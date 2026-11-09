@@ -75,7 +75,7 @@ What becomes an alert:
 
 - **Gifts** show the gift's name and how many, such as "Rose ×5". A combo counts as one alert with its final count.
 - **Follows** show once a stream per viewer, and **shares** at most once a minute per viewer.
-- **Likes** are added up per viewer and shown once they stop. They stay off the on-stream alerts and read-aloud unless you turn them on in the Theme Studio.
+- **Likes** are added up per viewer and shown once they stop. They stay off the on-stream alerts unless you turn them on in the Theme Studio, and are never read aloud automatically.
 - **Joins** are off. Turn on Settings → Filters → **Show who joins your TikTok LIVE** to see them.
 
 Only rows TikTok itself marks as gifts, follows and the like count. A viewer who types "followed the host" can't fake an alert.

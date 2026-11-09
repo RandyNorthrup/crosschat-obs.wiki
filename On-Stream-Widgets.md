@@ -21,7 +21,7 @@ CrossChat must be running for them to show anything. With OBS it starts by itsel
 
 Use the `http://127.0.0.1:4466/...` address rather than a local file. OBS 33's browser blocks pages opened as local files from reaching anything on `127.0.0.1`.
 
-The Theme Studio builds these addresses for you. Each widget card has a button that copies the address with your theme in it. In 1.8.0 it is called **Copy OBS address**, and in the next release **Copy address**.
+The Theme Studio builds these addresses for you. Each widget card has a button that copies the address with your theme in it. It is called **Copy address**.
 
 ## Feature a message
 
@@ -47,7 +47,7 @@ Add these to one source's address to override its theme. Start with `?` and join
 | `max` | `max=5` | Chat feed: messages on screen |
 | `seconds` | `seconds=0` | Chat feed: seconds each message stays; `0` stays |
 | `direction` | `direction=top` | Chat feed: newest at the `bottom` or `top` |
-| `align` | `align=right` | Chat feed: `left` or `right` |
+| `align` | `align=right` | Chat feed and viewer counter: `left` or `right` |
 | `delay` | `delay=10` | Chat feed: seconds each message waits before it shows |
 | `scale` | `scale=2` | Featured message: size compared with chat text |
 | `opacity` | `opacity=0.5` | Background opacity, 0 to 1 |
@@ -64,7 +64,7 @@ The full list and every theme setting are in [docs/THEMES.md](https://github.com
 
 ## Test without going live
 
-- The send-test button on each widget card in the Theme Studio puts a test message, featured message, viewer count or alert on the real sources in your scene. In 1.8.0 it is called **Send test to OBS**, and in the next release **Send test**.
+- The send-test button on each widget card in the Theme Studio puts a test message, featured message, viewer count or alert on the real sources in your scene. It is called **Send test**.
 - Add `?demo` to an address to see made-up data.
 
 ## When something looks wrong

@@ -14,11 +14,11 @@ No. Your streaming app does that. To reach several platforms at once, use what y
 
 ## Does it work with Streamlabs, XSplit or vMix?
 
-The on-stream widgets are ordinary web pages, so an app that can show one should work. OBS and Streamlabs Desktop are the ones tested. Following Streamlabs Desktop, and a Start stream button for other apps, arrive with the first release after 1.8.0. See [Streaming Apps](Streaming-Apps) and [Known Limits](Known-Limits#streaming-apps).
+Yes. CrossChat follows Streamlabs Desktop by itself, and has a Start stream button for anything else. OBS, Streamlabs Desktop, vMix, XSplit Broadcaster and Meld Studio have been tested. See [Streaming Apps](Streaming-Apps) and [Known Limits](Known-Limits#streaming-apps).
 
 ## Do I need the browser extension?
 
-Reading chat and the on-stream widgets work without it. Replying on YouTube, X, TikTok, Facebook, Instagram and Rumble, and X Live, need it. Twitch and Kick replies go through their official APIs and don't use it.
+Twitch, YouTube, Kick and Rumble chat and the on-stream widgets work without it. Reading X, TikTok, Facebook and Instagram needs it, as do replies everywhere except Twitch and Kick, and X Live. Twitch and Kick replies go through their official APIs and don't use it.
 
 ## Which browsers work?
 
@@ -30,11 +30,11 @@ Yes. **Try the demo** shows made-up chat, and nothing is posted anywhere. See [Q
 
 ## Can I hide which platform a message came from?
 
-Yes, from the first release after 1.8.0: **Hide every platform** in the Theme Studio. See [Themes and Logos](Themes-and-Logos#your-own-logos-and-names). In 1.8.0, you can already set **Show the platform as** to *Nothing* under *Platform tags*.
+Yes: **Hide every platform** in the Theme Studio. See [Themes and Logos](Themes-and-Logos#your-own-logos-and-names).
 
 ## Can I use my own logos?
 
-Yes, from the first release after 1.8.0: one for every platform, or one per platform. See [Themes and Logos](Themes-and-Logos#your-own-logos-and-names).
+Yes: one for every platform, or one per platform. See [Themes and Logos](Themes-and-Logos#your-own-logos-and-names).
 
 ## Am I allowed to show other platforms' chat on Twitch?
 
@@ -54,4 +54,4 @@ Run the newer download. It keeps your settings, themes, sign-ins and chat histor
 
 ## Why does it say "OBS" when I don't use OBS?
 
-CrossChat began as a companion for OBS, and the 1.8.0 release still assumes it in places. The next release uses neutral wording.
+CrossChat began as a companion for OBS, and some names still show that: the `x.end_with_obs` setting, for one. Everything on screen says "your streaming app" where it can.

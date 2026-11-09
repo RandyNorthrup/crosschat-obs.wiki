@@ -83,7 +83,7 @@ What differs on Linux:
 
 ## Add the browser extension
 
-Reading chat and the on-stream widgets work without the extension. Replying on YouTube, X, TikTok, Facebook, Instagram and Rumble, and X Live, need it.
+Twitch, YouTube, Kick and Rumble chat and the on-stream widgets work without the extension. Reading X, TikTok, Facebook and Instagram needs it, as do replies everywhere except Twitch and Kick, and X Live.
 
 1. Open `chrome://extensions` (or `edge://extensions`).
 2. Switch on **Developer mode**.
@@ -103,7 +103,7 @@ The extension asks for no Chrome permissions and reads no logins. See [Privacy a
 
 Run the newer download. It keeps your settings, themes, sign-ins and chat history. If OBS is open with CrossChat running, setup stops CrossChat, replaces its files and starts it again.
 
-**Then reload the extension:** open `chrome://extensions` (or `edge://extensions`) and press the reload arrow on CrossChat. The browser keeps running the old extension until you do, and the chat window says so.
+**Then reload the extension:** open `chrome://extensions` (or `edge://extensions`) and press the reload arrow on CrossChat. The browser keeps running the old extension until you do, and the chat window says so if it's too old to work.
 
 To be told when a new version is out, switch on the update notice in Settings → About. It is off by default.
 

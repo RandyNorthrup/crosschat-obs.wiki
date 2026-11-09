@@ -40,7 +40,7 @@ These pages get their own address, which the browser keeps apart from the CrossC
 | Caller | Can |
 |---|---|
 | The CrossChat window, the Theme Studio and the widgets | Everything |
-| Your own overlay pages | Their own files, and the public chat: `/events`, `/settings`, `/version`, `/themes` |
+| Your own overlay pages | Their own files, and the public chat: `/events`, `/settings`, `/version`, `/themes`, `/themes/<name>`, and the page files under `/web/` and `/overlay/` |
 | A program on this PC | Every `GET`. `POST` needs `Content-Type: application/json` |
 | A paired companion device | The chat, replies, moderation and featuring |
 | A page from any other website, or a local file | Nothing |
@@ -60,5 +60,5 @@ A Stream Deck or script can run `control.py` in CrossChat's `hub` folder:
 | `x-dry` | Test: fill X's form, never press Go Live |
 | `unfeature` | Take the featured message off the stream |
 | `demo` | Try CrossChat with made-up chat |
-| `stream-start`, `stream-end` | **Next release.** Say the stream has started or ended, with **Another app** |
-| `leave` | **Next release.** Close CrossChat, when it follows Streamlabs or nothing |
+| `stream-start`, `stream-end` | Say the stream has started or ended, with **Another app** |
+| `leave` | Close CrossChat, when it follows Streamlabs or nothing |

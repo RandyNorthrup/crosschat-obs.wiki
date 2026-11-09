@@ -32,8 +32,6 @@ http://127.0.0.1:4466/overlay/chat?theme=bubbles          just-chatting scene
 
 ## Your own logos and names
 
-> **Next release.** Custom logos and names arrive with the first release after 1.8.0.
-
 Open **Platform logos and names** in the Studio, to brand the widgets your way or to hide which platform a message came from.
 
 ![The Platform logos and names section, with custom logos on all four widgets in the preview](https://raw.githubusercontent.com/RandyNorthrup/crosschat-obs/main/assets/screenshots/studio-logos.png)
