@@ -24,7 +24,7 @@
 | Problem | What to check |
 |---|---|
 | "Replies to YouTube, X, TikTok, Facebook, Instagram and Rumble go out through the CrossChat window in Chrome or Edge with the extension" | [Add the extension](Install#add-the-browser-extension), then close the chat window and open it again |
-| The window says the extension is out of date | Open `chrome://extensions` (or `edge://extensions`) and press the reload arrow on CrossChat |
+| The window says the extension is out of date | Loaded unpacked: open `chrome://extensions` (or `edge://extensions`) and press the reload arrow on CrossChat. From the Chrome Web Store: switch on **Developer mode** there and press **Update** |
 | A reply to one platform failed | The chat window says why: not signed in, message too long, or chat not open. YouTube replies need you signed in to YouTube in the same browser |
 | The dock in OBS says "Couldn't load that page!" | OBS opened it before CrossChat was ready. Press **Click here to retry** in the dock |
 | "This CrossChat has no Twitch app Client ID" | This build can't connect to Twitch's API, so Twitch chat is read only in it |

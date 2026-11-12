@@ -85,6 +85,12 @@ What differs on Linux:
 
 Twitch, YouTube, Kick and Rumble chat and the on-stream widgets work without the extension. Reading X, TikTok, Facebook and Instagram needs it, as do replies everywhere except Twitch and Kick, and X Live.
 
+Open **[CrossChat on the Chrome Web Store](https://chromewebstore.google.com/detail/crosschat/bnjoldkacppoejikoiccgkblbajbenhj)** in Chrome and press **Add to Chrome**. In Edge, press **Allow extensions from other stores** on that page first. Chromium and Brave use the same page. It updates by itself from then on.
+
+### Without the store
+
+Load the copy that came with CrossChat. It matches the app you installed, and needs reloading after each update.
+
 1. Open `chrome://extensions` (or `edge://extensions`).
 2. Switch on **Developer mode**.
 3. Press **Load unpacked** and pick the folder for your system:
@@ -103,7 +109,7 @@ The extension asks for no Chrome permissions and reads no logins. See [Privacy a
 
 Run the newer download. It keeps your settings, themes, sign-ins and chat history. If OBS is open with CrossChat running, setup stops CrossChat, replaces its files and starts it again.
 
-**Then reload the extension:** open `chrome://extensions` (or `edge://extensions`) and press the reload arrow on CrossChat. The browser keeps running the old extension until you do, and the chat window says so if it's too old to work.
+The extension from the Chrome Web Store updates by itself. **If you loaded it unpacked,** open `chrome://extensions` (or `edge://extensions`) and press the reload arrow on CrossChat. The browser keeps running the old extension until you do, and the chat window says so if it's too old to work.
 
 To be told when a new version is out, switch on the update notice in Settings → About. It is off by default.
 
